@@ -149,4 +149,4 @@ Introduce domain-specific handlers implementing a shared abstraction.
 ## Related Documents
 
 - [API Reference](API-Reference) — Complete API endpoints, payloads, and state mappings
-- [Code Examples](Code-Examples) — Handler implementation examples and driver workflow![alt](url)
+- [Code Examples](Code-Examples) — Handler implementation examples and driver workflow
