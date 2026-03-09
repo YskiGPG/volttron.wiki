@@ -1,4 +1,3 @@
-# Sprint 1 Design Document
 ## Extending Write Access in Home Assistant Driver
 
 ---
